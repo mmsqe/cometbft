@@ -15,6 +15,8 @@
   lets patched nodes replay the block an upgrade stopped at, sync blocks built
   before the upgrade, and follow unpatched proposers during a rolling upgrade
   ([GHSA-xhmq-g59g-c4cv](https://github.com/cometbft/cometbft/security/advisories/GHSA-xhmq-g59g-c4cv))
+- `[blocksync]` hold `pool.mtx` and recompute `maxPeerHeight` in `Enable()`
+  ([\#5888](https://github.com/cometbft/cometbft/pull/5888))
 
 ### IMPROVEMENTS
 

@@ -17,6 +17,8 @@
   ([GHSA-xhmq-g59g-c4cv](https://github.com/cometbft/cometbft/security/advisories/GHSA-xhmq-g59g-c4cv))
 - `[blocksync]` hold `pool.mtx` and recompute `maxPeerHeight` in `Enable()`
   ([\#5888](https://github.com/cometbft/cometbft/pull/5888))
+- `[blocksync]` fix redo event loss, stale event cancellation, and optimize retry timer
+  ([\#5592](https://github.com/cometbft/cometbft/pull/5592))
 
 ### IMPROVEMENTS
 

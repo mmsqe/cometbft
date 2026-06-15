@@ -21,6 +21,8 @@
   ([\#5592](https://github.com/cometbft/cometbft/pull/5592))
 - `[mempool]` include proto framing overhead in AppReactor batch size to prevent peer teardown
   ([\#5956](https://github.com/cometbft/cometbft/pull/5956))
+- `[blocksync]` add `SyncTracker` to escape a blocksync stall caused by malicious peers
+  ([\#5900](https://github.com/cometbft/cometbft/pull/5900))
 
 ### IMPROVEMENTS
 

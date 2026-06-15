@@ -485,7 +485,7 @@ func newFilterReactor(t *testing.T, enabled bool) *Reactor {
 
 	requestsCh := make(chan BlockRequest, 1000)
 	errorsCh := make(chan peerError, 1000)
-	pool := NewBlockPool(1, requestsCh, errorsCh)
+	pool := NewBlockPool(1, requestsCh, errorsCh, 1*time.Second)
 	require.NoError(t, pool.Start())
 	t.Cleanup(func() { _ = pool.Stop() })
 
@@ -1015,7 +1015,7 @@ func TestPeerNotDisconnectedOnLateBlockResponseAfterConsensusSwitch(t *testing.T
 func TestEnableRaceWithSetPeerRange(t *testing.T) {
 	requestsCh := make(chan BlockRequest, 1000)
 	errorsCh := make(chan peerError, 1000)
-	pool := NewBlockPool(1, requestsCh, errorsCh)
+	pool := NewBlockPool(1, requestsCh, errorsCh, 1*time.Second)
 	require.NoError(t, pool.Start())
 	t.Cleanup(func() { _ = pool.Stop() })
 
@@ -1054,7 +1054,7 @@ func TestEnableRaceWithSetPeerRange(t *testing.T) {
 func TestEnableRecomputesMaxPeerHeight(t *testing.T) {
 	requestsCh := make(chan BlockRequest, 1000)
 	errorsCh := make(chan peerError, 1000)
-	pool := NewBlockPool(1, requestsCh, errorsCh)
+	pool := NewBlockPool(1, requestsCh, errorsCh, 1*time.Second)
 	require.NoError(t, pool.Start())
 	t.Cleanup(func() { _ = pool.Stop() })
 

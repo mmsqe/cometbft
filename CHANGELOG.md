@@ -19,6 +19,8 @@
   ([\#5888](https://github.com/cometbft/cometbft/pull/5888))
 - `[blocksync]` fix redo event loss, stale event cancellation, and optimize retry timer
   ([\#5592](https://github.com/cometbft/cometbft/pull/5592))
+- `[mempool]` include proto framing overhead in AppReactor batch size to prevent peer teardown
+  ([\#5956](https://github.com/cometbft/cometbft/pull/5956))
 
 ### IMPROVEMENTS
 
